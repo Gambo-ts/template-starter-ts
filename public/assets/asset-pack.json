@@ -1,0 +1,95 @@
+{
+  "animation_json": {
+    "files": [
+      {
+        "url": "assets/animations.json",
+        "type": "animation",
+        "key": "animations"
+      }
+    ]
+  },
+  "fonts": {
+    "files": [
+      {
+        "url": "assets/fronts/retro-pixel-arcade.otf.woff2",
+        "type": "font",
+        "key": "RetroPixel",
+        "fontType": "opentype"
+      },
+      {
+        "url": "assets/fronts/supercell-magic_0.ttf",
+        "type": "font",
+        "key": "SupercellMagic",
+        "fontType": "opentype"
+      }
+    ]
+  },
+  "gundam_animations": {
+    "files": [
+      {
+        "url": "https://specai-game-assets.s3.us-west-1.amazonaws.com/261/animations/f7ea9b72-5d62-4378-970f-c0eb424b2efa/749a51e2-f609-4f32-beb0-90e07832c35a.png",
+        "type": "image",
+        "key": "gundam_idle_frame1"
+      },
+      {
+        "url": "https://specai-game-assets.s3.us-west-1.amazonaws.com/261/animations/f7ea9b72-5d62-4378-970f-c0eb424b2efa/f82a19a8-80d0-4415-a4fd-16925b32adea.png",
+        "type": "image",
+        "key": "gundam_idle_frame2"
+      }
+    ]
+  },
+  "tilemaps": {
+    "files": [
+      {
+        "type": "tilemapTiledJSON",
+        "key": "mario_level_1",
+        "url": "https://cdn-game-mcp.gambo.ai/ef5225aa-04f9-4230-8590-52218a0c6427/tile_maps/mario_level_1.json"
+      }
+    ]
+  },
+  "tilesets": {
+    "files": [
+      {
+        "type": "image",
+        "key": "mario_ground_tileset",
+        "url": "https://cdn-game-mcp.gambo.ai/aeb1959d-77de-47d4-85de-cfb6946d1c91/tilesets/mario_ground_tileset.png"
+      }
+    ]
+  },
+  "backgrounds": {
+    "files": [
+      {
+        "type": "image",
+        "key": "space_background",
+        "url": "https://specai-game-assets.s3.us-west-1.amazonaws.com/261/images/f1d2ae3c-cc48-4c40-b05c-4a141394a145.png"
+      }
+    ]
+  },
+  "ui_images": {
+    "files": [
+      {
+        "type": "image",
+        "key": "game_title",
+        "url": "https://specai-game-assets.s3.us-west-1.amazonaws.com/261/images/game_title.png"
+      }
+    ]
+  },
+  "sound_effects": {
+    "files": [
+    ]
+  },
+  "background_musics": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "space_battle_8bit_theme",
+        "url": "https://specai-game-assets.s3.us-west-1.amazonaws.com/261/music/space_battle_8bit_theme.wav"
+      }
+    ]
+  },
+  "meta": {
+    "app": "Gambo AI",
+    "version": 1,
+    "showAllFilesInBlocks": false
+  }
+}
